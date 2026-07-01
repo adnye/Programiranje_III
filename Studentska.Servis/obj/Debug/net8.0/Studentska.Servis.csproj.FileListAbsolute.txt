@@ -1,0 +1,60 @@
+C:\Users\Adna\Desktop\1 I 2 ZADATAK\Studentska.Servis\bin\Debug\net8.0\Studentska.Servis.deps.json
+C:\Users\Adna\Desktop\1 I 2 ZADATAK\Studentska.Servis\bin\Debug\net8.0\Studentska.Servis.dll
+C:\Users\Adna\Desktop\1 I 2 ZADATAK\Studentska.Servis\bin\Debug\net8.0\Studentska.Servis.pdb
+C:\Users\Adna\Desktop\1 I 2 ZADATAK\Studentska.Servis\bin\Debug\net8.0\Studentska.Data.dll
+C:\Users\Adna\Desktop\1 I 2 ZADATAK\Studentska.Servis\bin\Debug\net8.0\Studentska.Data.pdb
+C:\Users\Adna\Desktop\1 I 2 ZADATAK\Studentska.Servis\obj\Debug\net8.0\Studentska.Servis.csproj.AssemblyReference.cache
+C:\Users\Adna\Desktop\1 I 2 ZADATAK\Studentska.Servis\obj\Debug\net8.0\Studentska.Servis.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Adna\Desktop\1 I 2 ZADATAK\Studentska.Servis\obj\Debug\net8.0\Studentska.Servis.AssemblyInfoInputs.cache
+C:\Users\Adna\Desktop\1 I 2 ZADATAK\Studentska.Servis\obj\Debug\net8.0\Studentska.Servis.AssemblyInfo.cs
+C:\Users\Adna\Desktop\1 I 2 ZADATAK\Studentska.Servis\obj\Debug\net8.0\Studentska.Servis.csproj.CoreCompileInputs.cache
+C:\Users\Adna\Desktop\1 I 2 ZADATAK\Studentska.Servis\obj\Debug\net8.0\Students.96559ABF.Up2Date
+C:\Users\Adna\Desktop\1 I 2 ZADATAK\Studentska.Servis\obj\Debug\net8.0\Studentska.Servis.dll
+C:\Users\Adna\Desktop\1 I 2 ZADATAK\Studentska.Servis\obj\Debug\net8.0\refint\Studentska.Servis.dll
+C:\Users\Adna\Desktop\1 I 2 ZADATAK\Studentska.Servis\obj\Debug\net8.0\Studentska.Servis.pdb
+C:\Users\Adna\Desktop\1 I 2 ZADATAK\Studentska.Servis\obj\Debug\net8.0\ref\Studentska.Servis.dll
+C:\Users\Adna\Desktop\PRIII_14022026_1)2)_ver2\Studentska.Servis\bin\Debug\net8.0\Studentska.Servis.deps.json
+C:\Users\Adna\Desktop\PRIII_14022026_1)2)_ver2\Studentska.Servis\bin\Debug\net8.0\Studentska.Servis.dll
+C:\Users\Adna\Desktop\PRIII_14022026_1)2)_ver2\Studentska.Servis\bin\Debug\net8.0\Studentska.Servis.pdb
+C:\Users\Adna\Desktop\PRIII_14022026_1)2)_ver2\Studentska.Servis\bin\Debug\net8.0\Studentska.Data.dll
+C:\Users\Adna\Desktop\PRIII_14022026_1)2)_ver2\Studentska.Servis\bin\Debug\net8.0\Studentska.Data.pdb
+C:\Users\Adna\Desktop\PRIII_14022026_1)2)_ver2\Studentska.Servis\obj\Debug\net8.0\Studentska.Servis.csproj.AssemblyReference.cache
+C:\Users\Adna\Desktop\PRIII_14022026_1)2)_ver2\Studentska.Servis\obj\Debug\net8.0\Studentska.Servis.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Adna\Desktop\PRIII_14022026_1)2)_ver2\Studentska.Servis\obj\Debug\net8.0\Studentska.Servis.AssemblyInfoInputs.cache
+C:\Users\Adna\Desktop\PRIII_14022026_1)2)_ver2\Studentska.Servis\obj\Debug\net8.0\Studentska.Servis.AssemblyInfo.cs
+C:\Users\Adna\Desktop\PRIII_14022026_1)2)_ver2\Studentska.Servis\obj\Debug\net8.0\Studentska.Servis.csproj.CoreCompileInputs.cache
+C:\Users\Adna\Desktop\PRIII_14022026_1)2)_ver2\Studentska.Servis\obj\Debug\net8.0\Students.96559ABF.Up2Date
+C:\Users\Adna\Desktop\PRIII_14022026_1)2)_ver2\Studentska.Servis\obj\Debug\net8.0\Studentska.Servis.dll
+C:\Users\Adna\Desktop\PRIII_14022026_1)2)_ver2\Studentska.Servis\obj\Debug\net8.0\refint\Studentska.Servis.dll
+C:\Users\Adna\Desktop\PRIII_14022026_1)2)_ver2\Studentska.Servis\obj\Debug\net8.0\Studentska.Servis.pdb
+C:\Users\Adna\Desktop\PRIII_14022026_1)2)_ver2\Studentska.Servis\obj\Debug\net8.0\ref\Studentska.Servis.dll
+C:\Users\Adna\Desktop\PRIII_14022026_1)2)3)4)_ver2\Studentska.Servis\bin\Debug\net8.0\Studentska.Servis.deps.json
+C:\Users\Adna\Desktop\PRIII_14022026_1)2)3)4)_ver2\Studentska.Servis\bin\Debug\net8.0\Studentska.Servis.dll
+C:\Users\Adna\Desktop\PRIII_14022026_1)2)3)4)_ver2\Studentska.Servis\bin\Debug\net8.0\Studentska.Servis.pdb
+C:\Users\Adna\Desktop\PRIII_14022026_1)2)3)4)_ver2\Studentska.Servis\bin\Debug\net8.0\Studentska.Data.dll
+C:\Users\Adna\Desktop\PRIII_14022026_1)2)3)4)_ver2\Studentska.Servis\bin\Debug\net8.0\Studentska.Data.pdb
+C:\Users\Adna\Desktop\PRIII_14022026_1)2)3)4)_ver2\Studentska.Servis\obj\Debug\net8.0\Studentska.Servis.csproj.AssemblyReference.cache
+C:\Users\Adna\Desktop\PRIII_14022026_1)2)3)4)_ver2\Studentska.Servis\obj\Debug\net8.0\Studentska.Servis.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Adna\Desktop\PRIII_14022026_1)2)3)4)_ver2\Studentska.Servis\obj\Debug\net8.0\Studentska.Servis.AssemblyInfoInputs.cache
+C:\Users\Adna\Desktop\PRIII_14022026_1)2)3)4)_ver2\Studentska.Servis\obj\Debug\net8.0\Studentska.Servis.AssemblyInfo.cs
+C:\Users\Adna\Desktop\PRIII_14022026_1)2)3)4)_ver2\Studentska.Servis\obj\Debug\net8.0\Studentska.Servis.csproj.CoreCompileInputs.cache
+C:\Users\Adna\Desktop\PRIII_14022026_1)2)3)4)_ver2\Studentska.Servis\obj\Debug\net8.0\Students.96559ABF.Up2Date
+C:\Users\Adna\Desktop\PRIII_14022026_1)2)3)4)_ver2\Studentska.Servis\obj\Debug\net8.0\Studentska.Servis.dll
+C:\Users\Adna\Desktop\PRIII_14022026_1)2)3)4)_ver2\Studentska.Servis\obj\Debug\net8.0\refint\Studentska.Servis.dll
+C:\Users\Adna\Desktop\PRIII_14022026_1)2)3)4)_ver2\Studentska.Servis\obj\Debug\net8.0\Studentska.Servis.pdb
+C:\Users\Adna\Desktop\PRIII_14022026_1)2)3)4)_ver2\Studentska.Servis\obj\Debug\net8.0\ref\Studentska.Servis.dll
+C:\Users\Adna\Desktop\PRIII_14022026_1)2)3)4)5)\Studentska.Servis\bin\Debug\net8.0\Studentska.Servis.deps.json
+C:\Users\Adna\Desktop\PRIII_14022026_1)2)3)4)5)\Studentska.Servis\bin\Debug\net8.0\Studentska.Servis.dll
+C:\Users\Adna\Desktop\PRIII_14022026_1)2)3)4)5)\Studentska.Servis\bin\Debug\net8.0\Studentska.Servis.pdb
+C:\Users\Adna\Desktop\PRIII_14022026_1)2)3)4)5)\Studentska.Servis\bin\Debug\net8.0\Studentska.Data.dll
+C:\Users\Adna\Desktop\PRIII_14022026_1)2)3)4)5)\Studentska.Servis\bin\Debug\net8.0\Studentska.Data.pdb
+C:\Users\Adna\Desktop\PRIII_14022026_1)2)3)4)5)\Studentska.Servis\obj\Debug\net8.0\Studentska.Servis.csproj.AssemblyReference.cache
+C:\Users\Adna\Desktop\PRIII_14022026_1)2)3)4)5)\Studentska.Servis\obj\Debug\net8.0\Studentska.Servis.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Adna\Desktop\PRIII_14022026_1)2)3)4)5)\Studentska.Servis\obj\Debug\net8.0\Studentska.Servis.AssemblyInfoInputs.cache
+C:\Users\Adna\Desktop\PRIII_14022026_1)2)3)4)5)\Studentska.Servis\obj\Debug\net8.0\Studentska.Servis.AssemblyInfo.cs
+C:\Users\Adna\Desktop\PRIII_14022026_1)2)3)4)5)\Studentska.Servis\obj\Debug\net8.0\Studentska.Servis.csproj.CoreCompileInputs.cache
+C:\Users\Adna\Desktop\PRIII_14022026_1)2)3)4)5)\Studentska.Servis\obj\Debug\net8.0\Students.96559ABF.Up2Date
+C:\Users\Adna\Desktop\PRIII_14022026_1)2)3)4)5)\Studentska.Servis\obj\Debug\net8.0\Studentska.Servis.dll
+C:\Users\Adna\Desktop\PRIII_14022026_1)2)3)4)5)\Studentska.Servis\obj\Debug\net8.0\refint\Studentska.Servis.dll
+C:\Users\Adna\Desktop\PRIII_14022026_1)2)3)4)5)\Studentska.Servis\obj\Debug\net8.0\Studentska.Servis.pdb
+C:\Users\Adna\Desktop\PRIII_14022026_1)2)3)4)5)\Studentska.Servis\obj\Debug\net8.0\ref\Studentska.Servis.dll

@@ -1,0 +1,83 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Adna\\Desktop\\PRIII_14022026_1)2)3)4)5)\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0D087865-D4CE-4855-B643-9B7B48F9BB12}|Studentska.WinApp\\Studentska.WinApp.csproj|c:\\users\\adna\\desktop\\priii_14022026_1)2)3)4)5)\\studentska.winapp\\ispitib230014\\frmpraksaaddeditib230014.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D087865-D4CE-4855-B643-9B7B48F9BB12}|Studentska.WinApp\\Studentska.WinApp.csproj|solutionrelative:studentska.winapp\\ispitib230014\\frmpraksaaddeditib230014.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D087865-D4CE-4855-B643-9B7B48F9BB12}|Studentska.WinApp\\Studentska.WinApp.csproj|c:\\users\\adna\\desktop\\priii_14022026_1)2)3)4)5)\\studentska.winapp\\ispitib230014\\frmpraksaaddeditib230014.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0D087865-D4CE-4855-B643-9B7B48F9BB12}|Studentska.WinApp\\Studentska.WinApp.csproj|solutionrelative:studentska.winapp\\ispitib230014\\frmpraksaaddeditib230014.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D087865-D4CE-4855-B643-9B7B48F9BB12}|Studentska.WinApp\\Studentska.WinApp.csproj|c:\\users\\adna\\desktop\\priii_14022026_1)2)3)4)5)\\studentska.winapp\\izvjestaji\\frmizvjestaji.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0D087865-D4CE-4855-B643-9B7B48F9BB12}|Studentska.WinApp\\Studentska.WinApp.csproj|solutionrelative:studentska.winapp\\izvjestaji\\frmizvjestaji.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 168,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frmPraksaAddEditIB230014.cs",
+              "DocumentMoniker": "C:\\Users\\Adna\\Desktop\\PRIII_14022026_1)2)3)4)5)\\Studentska.WinApp\\IspitIB230014\\frmPraksaAddEditIB230014.cs",
+              "RelativeDocumentMoniker": "Studentska.WinApp\\IspitIB230014\\frmPraksaAddEditIB230014.cs",
+              "ToolTip": "C:\\Users\\Adna\\Desktop\\PRIII_14022026_1)2)3)4)5)\\Studentska.WinApp\\IspitIB230014\\frmPraksaAddEditIB230014.cs",
+              "RelativeToolTip": "Studentska.WinApp\\IspitIB230014\\frmPraksaAddEditIB230014.cs",
+              "ViewState": "AgIAANkAAAAAAAAAAAAqwPIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T12:41:39.49Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frmPraksaAddEditIB230014.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Adna\\Desktop\\PRIII_14022026_1)2)3)4)5)\\Studentska.WinApp\\IspitIB230014\\frmPraksaAddEditIB230014.cs",
+              "RelativeDocumentMoniker": "Studentska.WinApp\\IspitIB230014\\frmPraksaAddEditIB230014.cs",
+              "ToolTip": "C:\\Users\\Adna\\Desktop\\PRIII_14022026_1)2)3)4)5)\\Studentska.WinApp\\IspitIB230014\\frmPraksaAddEditIB230014.cs [Design]",
+              "RelativeToolTip": "Studentska.WinApp\\IspitIB230014\\frmPraksaAddEditIB230014.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T12:41:36.88Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "frmIzvjestaji.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Adna\\Desktop\\PRIII_14022026_1)2)3)4)5)\\Studentska.WinApp\\Izvjestaji\\frmIzvjestaji.cs",
+              "RelativeDocumentMoniker": "Studentska.WinApp\\Izvjestaji\\frmIzvjestaji.cs",
+              "ToolTip": "C:\\Users\\Adna\\Desktop\\PRIII_14022026_1)2)3)4)5)\\Studentska.WinApp\\Izvjestaji\\frmIzvjestaji.cs [Design]",
+              "RelativeToolTip": "Studentska.WinApp\\Izvjestaji\\frmIzvjestaji.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T20:23:48.543Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 52,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
